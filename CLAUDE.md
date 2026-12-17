@@ -1,6 +1,6 @@
 # Connector-game
 
-Jogo HTML simples desenhado pelo filho do Nuno (11 anos). É ele que dá as instruções; dúvidas técnicas vão para o Nuno. Falar em português, de forma simples.
+Jogo HTML simples desenhado por uma criança. É ela que dá as instruções; dúvidas técnicas vão para o Nuno. Falar em português, de forma simples.
 
 ## Como funciona
 - A ficha voa sozinha para a frente; ↑ ↓ ou W S para fugir. 3 vidas (corações).
